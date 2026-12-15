@@ -16,7 +16,7 @@ I'm passionate about Java, Spring Boot, and Web Development. I enjoy building re
 ## 🌐 Connect with Me
 
 * LinkedIn : www.linkedin.com/in/dilshan-sandeepa-51523839a
-* Email    : dilshansandeepa099@gmail.com
+* Email    : dilshanpersonal24@gmail.com
 
 ---
 
