@@ -29,7 +29,7 @@ I'm passionate about Java, Spring Boot, and Web Development. I enjoy building re
 
 ### 🧩 All Languages Used (by percentage)
 
-<div align="center">
+<div >
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dilshan-sandeepa&layout=compact&langs_count=20&theme=tokyonight&hide_border=true&card_width=500" alt="All Languages" />
 
@@ -40,18 +40,9 @@ I'm passionate about Java, Spring Boot, and Web Development. I enjoy building re
 <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=dilshan-sandeepa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-<img src="https://streak-stats.demolab.com?user=dilshan-sandeepa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img width="49%" src="https://streak-stats.demolab.com?user=dilshan-sandeepa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
-### 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/70a5fd/dilshan-sandeepa" alt="Contribution Chart" />
-
-</div>
-
----
 
 ### ⭐ Thanks for visiting my profile!
