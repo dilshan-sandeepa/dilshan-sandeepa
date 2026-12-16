@@ -22,20 +22,10 @@ I'm passionate about Java, Spring Boot, and Web Development. I enjoy building re
 
 ## 💻 Languages and Tools
 
-[![My Skills](https://skillicons.dev/icons?i=java,spring,html,css,js,php,c,cs,mysql,postgres,git,github,vscode,visualstudio,idea,figma)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,spring,html,css,js,php,c,cs,mysql,postgres,git,github,vscode,visualstudio,figma)](https://skillicons.dev)
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=dilshan-sandeepa&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dilshan-sandeepa&layout=donut&langs_count=20&theme=tokyonight&hide_border=true&card_width=400" alt="Top Languages" />
-
-<img src="https://streak-stats.demolab.com?user=dilshan-sandeepa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
 
 ### 🧩 All Languages Used (by percentage)
 
@@ -51,7 +41,6 @@ I'm passionate about Java, Spring Boot, and Web Development. I enjoy building re
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=dilshan-sandeepa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dilshan-sandeepa&layout=compact&langs_count=10&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
 <img src="https://streak-stats.demolab.com?user=dilshan-sandeepa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
@@ -65,7 +54,5 @@ I'm passionate about Java, Spring Boot, and Web Development. I enjoy building re
 </div>
 
 ---
-
-### ⭐ Thanks for visiting my profile!
 
 ### ⭐ Thanks for visiting my profile!
