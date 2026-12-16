@@ -39,8 +39,8 @@ I'm passionate about Java, Spring Boot, and Web Development. I enjoy building re
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dilshan-sandeepa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-<img width="49%" src="https://streak-stats.demolab.com?user=dilshan-sandeepa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img height="195" src="https://github-readme-stats.vercel.app/api?username=dilshan-sandeepa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+<img height="195" src="https://streak-stats.demolab.com?user=dilshan-sandeepa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
