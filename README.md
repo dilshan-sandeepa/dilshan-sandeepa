@@ -45,22 +45,27 @@ I'm passionate about Java, Spring Boot, and Web Development. I enjoy building re
 
 </div>
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dilshan-sandeepa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dilshan-sandeepa&layout=compact&langs_count=10&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+<img src="https://streak-stats.demolab.com?user=dilshan-sandeepa&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
 ### 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dilshan-sandeepa&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
-
-</div>
-
-### 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=dilshan-sandeepa&theme=tokyonight&no-frame=true&row=1&column=7" alt="Trophies" />
+<img src="https://ghchart.rshah.org/70a5fd/dilshan-sandeepa" alt="Contribution Chart" />
 
 </div>
 
 ---
+
+### ⭐ Thanks for visiting my profile!
 
 ### ⭐ Thanks for visiting my profile!
