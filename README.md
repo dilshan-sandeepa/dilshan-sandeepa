@@ -1,22 +1,25 @@
 # Hi 👋, I'm Dilshan
 
-I'm passionate about Java, Spring Boot, and Web Development. I enjoy building real-world applications and continuously learning new technologies.
+I'm an aspiring **Full-Stack Developer** with a strong interest in building modern, scalable, and high-performance web applications. I enjoy transforming ideas into real-world solutions through clean code, creative problem-solving, and modern development technologies. My technical interests span **Python**, **Java**, **Spring Boot**, **JavaScript**, **TypeScript**, **React**, **Next.js**, **Node.js**, **Express.js**, and **NestJS**.
+
+I'm passionate about continuous learning, exploring emerging technologies, and building innovative, scalable applications with clean, maintainable code.
 
 ---
 
 ## 🚀 About Me
 
-* 🎓 Computer Science Student
-* 🔭 Working on **Social Media Web Application**
-* 👯 Looking to collaborate on **Open Source Projects**
-* ⚡ Fun fact: I love solving coding challenges.
+* 🎓 Computer Science Undergraduate at the University of Kelaniya.
+* 💻 Aspiring Full-Stack Developer passionate about building modern web applications.
+* 🌱 Continuously learning and exploring new technologies.
+* 👯 Open to collaborating on **Open-Source Projects** and innovative ideas.
+* ⚡ Fun fact: I enjoy solving coding challenges and turning ideas into real-world applications.
 
 ---
 
 ## 🌐 Connect with Me
 
 * LinkedIn : [www.linkedin.com/in/dilshan-sandeepa-51523839a](https://www.linkedin.com/in/dilshan-sandeepa-51523839a)
-* Email    : dilshanpersonal24@gmail.com
+* Email&nbsp;&nbsp;&nbsp;: dilshanpersonal24@gmail.com
 
 ---
 
