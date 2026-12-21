@@ -25,11 +25,11 @@ I'm passionate about continuous learning, exploring emerging technologies, and b
 
 ## 💻 Languages and Tools
 
-[![My Skills](https://skillicons.dev/icons?i=java,spring,html,css,js,c,cs,vscode,visualstudio,figma)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,spring,react,nextjs,python,html,css,js,c,cs,vscode,visualstudio,figma)](https://skillicons.dev)
 
 ---
 
-## 🗄️ Databases
+## 🗄️ Databases and Tools
 
 [![Databases](https://skillicons.dev/icons?i=mysql,php,postgres,supabase)](https://skillicons.dev)
 
