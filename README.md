@@ -19,7 +19,7 @@ I'm passionate about continuous learning, exploring emerging technologies, and b
 ## 🌐 Connect with Me
 
 * LinkedIn : [www.linkedin.com/in/dilshan-sandeepa-51523839a](https://www.linkedin.com/in/dilshan-sandeepa-51523839a)
-* Email&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: dilshanpersonal24@gmail.com
+* Email&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: dilshanpersonal24@gmail.com
 
 ---
 
